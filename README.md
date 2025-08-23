@@ -21,9 +21,15 @@ The script works with both [pypdf](https://pypdf.readthedocs.io/) and [PyPDF2](h
 
 ---
 
-## Installation
+## Download PDFBookMarker GUI
+You can download the GUI version of PDFBookMarker as an executable and get started right away.
 
-Clone the repository and install dependencies:
+[Download the latest Windows EXE](https://github.com/Stripedog/PDFBookMarker/releases/tag/v0.1.0)
+
+## Installation
+If you don't want to bother with CLI (Command Line Interface) or deal with python directly, just download PDFBookMarker GUI as mentioned above.
+
+If, however, you know what you're doing or at least think you know what you're doing (like me), then clone the repository and install dependencies:
 
 ```bash
 git clone https://github.com/Stripedog/PDFBookMarker.git
@@ -31,7 +37,7 @@ cd pdfbm
 pip install pypdf PyPDF2
 ```
 
-Python 3.7+ is recommended.
+Python 3.13+ is recommended.
 
 ---
 
