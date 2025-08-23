@@ -37,6 +37,13 @@ You can download the GUI version of PDFBookMarker as an executable and get start
 
 [Download the latest Windows EXE](https://github.com/Stripedog/PDFBookMarker/releases/tag/v0.1.0)
 
+### "My Antivirus Flagged pdfbm_gui.exe as Dangerous"
+Yeah, Windows Defender will likely mark it as "Trojan:Win32/Wacatac.B!", Avast and AVG may mark it as "Win64::UnwantedX-gen [PUP]", and some others may mark it as a Trojan, Backdoor, or otherwise malicious or unsafe.
+
+This is a false flag and a known issue with using PyInstaller, though it's not really PyInstaller's fault. Malware authors and other malicious developers use PyInstaller (and methods similar to what PyInstaller does) to create their malicious software. This means that most PyInstaller-built programs tend to get false flagged by some antivirus software.
+
+I assure you that the executable is safe to use; you can whitelist it in your antivrus. But you don't have to take my word for it; feel free to compile the executable yourself, all the code I used with PyInstaller to create it is here for you to see. Or use the CLI method; that .py script doesn't get flagged at all.
+
 ## Installation
 If you don't want to bother with CLI (Command Line Interface) or deal with python directly, just download PDFBookMarker GUI as mentioned above.
 
