@@ -4,7 +4,7 @@
 1) Put these files **in the same folder** as `pdfbm.py`:
    - pdfbm_gui.py
    - build_windows.bat
-   - pdfbm_gui.spec (optional, advanced)
+   - pdfbm_gui.spec
    - requirements.txt
 
 2) Open **Command Prompt** in that folder and run:
