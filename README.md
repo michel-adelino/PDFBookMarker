@@ -8,6 +8,17 @@ It’s useful for:
 
 The script works with both [pypdf](https://pypdf.readthedocs.io/) and [PyPDF2](https://pypi.org/project/PyPDF2/).
 
+There's a simple executible version available that uses a GUI and makes things quite easy.
+
+<img width="526" height="324" alt="Screenshot 2025-08-23 052744" src="https://github.com/user-attachments/assets/922f3fed-b090-4e2d-a097-84ece578b2d0" />
+
+PDFBookMakrer GUI
+
+<img width="526" height="324" alt="Screenshot 2025-08-23 053258" src="https://github.com/user-attachments/assets/f2a6d068-4c00-415e-8468-4d6d44eb0dc9" />
+
+A look at the GUI in use.
+
+
 ---
 
 ## Features
